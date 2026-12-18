@@ -1,391 +1,212 @@
 <!DOCTYPE html>
-<html lang="zh-tw"><head>
+<html lang="zh-Hant">
+<head>
   <meta charset="utf-8">
-  <title>About - Hao-Chieh Kuo | Data Scientist</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Hao-Chieh Kuo</title>
+  <meta name="description" content="About Hao-Chieh Kuo — Data Scientist &amp; Machine Learning Engineer specializing in scalable data pipelines, predictive modeling, AI agents, and open-source tools.">
+  <meta name="theme-color" content="#090f0e">
 
-  <!-- mobile responsive meta -->
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta name="description" content="Learn more about Hao-Chieh Kuo, a passionate Data Scientist specializing in Machine Learning, Python, and Statistical Analysis.">
-  <meta name="author" content="Kuo">
-  <meta name="generator" content="Hugo 0.79.0" />
+  <link rel="icon" href="/images/author.jpg" type="image/jpeg">
 
-  <!-- plugins -->
-  
-  <link rel="stylesheet" href="/plugins/bootstrap/bootstrap.min.css">
-  
-  <link rel="stylesheet" href="/plugins/slick/slick.css">
-  
-  <link rel="stylesheet" href="/plugins/themify-icons/themify-icons.css">
-  
-  <link rel="stylesheet" href="/plugins/venobox/venobox.css">
-  
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/resume.css">
+</head>
+<body>
+  <header class="mast">
+    <div class="container">
+      <a href="/" class="wordmark"><img src="/images/author.jpg" alt="" width="44" height="44">kuonumber</a>
+      <nav aria-label="主選單">
+        <a href="/">首頁</a>
+        <a href="/#projects">專案</a>
+        <a href="/contact/">聯絡</a>
+      </nav>
+    </div>
+  </header>
 
-  <!-- Main Stylesheet -->
-  
-  <link rel="stylesheet" href="/scss/style.min.css" media="screen">
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">About · Background &amp; Philosophy</span>
+        <h1 class="page-title">關於我</h1>
+        <p class="page-lead">
+          你好，我是郭浩傑（Hao-Chieh Kuo），來自台灣台中的 Data Scientist &amp; Machine Learning Engineer。
+        </p>
+      </div>
+    </section>
 
-  <!--Favicon-->
-  <link rel="shortcut icon" href="/images/favicon.png" type="image/x-icon">
-  <link rel="icon" href="/images/favicon.png" type="image/x-icon">
+    <!-- Bio + Portrait Bento -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="bento-grid">
+          <div class="bento-card col-5" style="display:flex;flex-direction:column;justify-content:space-between;gap:1.25rem">
+            <div class="portrait-card">
+              <img src="/images/author.jpg" alt="Hao-Chieh Kuo’s orca avatar" width="1254" height="1254">
+              <div class="portrait-overlay">
+                <div class="portrait-caption">
+                  <strong>Hao-Chieh Kuo</strong>
+                  <span>Taichung, Taiwan</span>
+                </div>
+              </div>
+            </div>
+            <div class="mini-metrics" style="margin-top:0">
+              <div class="mini-metric">
+                <span class="mini-metric-num">ML / AI</span>
+                <span class="mini-metric-lbl">Primary Domain</span>
+              </div>
+              <div class="mini-metric">
+                <span class="mini-metric-num">UTC+8</span>
+                <span class="mini-metric-lbl">台中, 台灣</span>
+              </div>
+            </div>
+          </div>
 
-  <!-- google analitycs -->
-  <script>
-    (function (i, s, o, g, r, a, m) {
-      i['GoogleAnalyticsObject'] = r;
-      i[r] = i[r] || function () {
-        (i[r].q = i[r].q || []).push(arguments)
-      }, i[r].l = 1 * new Date();
-      a = s.createElement(o),
-        m = s.getElementsByTagName(o)[0];
-      a.async = 1;
-      a.src = g;
-      m.parentNode.insertBefore(a, m)
-    })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
-    ga('create', 'UA-186261756-1', 'auto');
-    ga('send', 'pageview');
-  </script>
-
-</head><body>
-<style>
-/* Footer spacing tweaks only */
-footer h6 { margin-bottom: 1rem; }
-footer ul li { margin-bottom: .5rem; }
-</style>
-<!-- preloader start -->
-<div class="preloader">
-  
-</div>
-<!-- preloader end -->
-<!-- navigation -->
-<header class="navigation">
-  <div class="container">
-    
-    <nav class="navbar navbar-expand-lg navbar-white bg-transparent border-bottom pl-0">
-      <a class="navbar-brand mobile-view" href="/"><img class="img-fluid"
-          src="/images/logo.png" alt="Kuo's Blog"></a>
-      <button class="navbar-toggler border-0" type="button" data-toggle="collapse" data-target="#navigation">
-        <i class="ti-menu h3"></i>
-      </button>
-
-      <div class="collapse navbar-collapse text-center" id="navigation">
-        <div class="desktop-view">
-          <ul class="navbar-nav mr-auto">
-            
-            <li class="nav-item">
-              <a class="nav-link" href="https://github.com/kuonumber"><i class="ti-github"></i></a>
-            </li>
-            
-            <li class="nav-item">
-              <a class="nav-link" href="https://www.linkedin.com/in/kuohaochieh/"><i class="ti-linkedin"></i></a>
-            </li>
-            
-            <li class="nav-item">
-              <a class="nav-link" href="https://medium.com/@kuonumber"><i class="ti-world"></i></a>
-            </li>
-            
-          </ul>
+          <article class="bento-card col-7" style="display:flex;flex-direction:column;justify-content:center;gap:1.1rem">
+            <span class="section-label" style="margin-bottom:0">Biography</span>
+            <h2 class="section-title" style="font-size:clamp(1.45rem,2.4vw,1.9rem)">從模型研究到端到端產品落地</h2>
+            <p class="bento-text">
+              我長期深耕於 Python、機器學習演算法與統計分析，專注於建立可擴展的資料管線與預測模型，協助企業將龐雜資料轉化為可執行的商業洞察與自動化決策。
+            </p>
+            <p class="bento-text">
+              過去的實務經歷橫跨多個產業領域，包含推薦系統（Recommendation Systems）、自然語言處理（NLP）、電腦視覺（Computer Vision）以及預測分析（Predictive Analytics）。我重視跨團隊協作，習慣從問題定義、實驗驗證一路推進到穩定部署與效能追蹤。
+            </p>
+            <p class="bento-text">
+              在日常工作之外，我熱衷於探索新一代 AI Agent 與 MCP 工作流，並親手打造各種解決生活與開發痛點的小工具（如 SwiftUI 跨裝置工具、Chrome 擴充套件與系統自動化腳本），同時持續透過 Medium 撰寫技術筆記與閱讀反思，與社群分享實作過程中的真實收穫。
+            </p>
+            <div class="btn-group" style="margin-top:0.5rem">
+              <a class="btn btn-primary" href="/contact/">聯絡我</a>
+              <a class="btn btn-secondary" href="https://www.linkedin.com/in/kuohaochieh/" target="_blank" rel="noopener noreferrer">LinkedIn 履歷</a>
+              <a class="btn btn-secondary" href="https://github.com/kuonumber" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
         </div>
+      </div>
+    </section>
 
-        <a class="navbar-brand mx-auto desktop-view" href="/"><img class="img-fluid"
-            src="/images/logo.png" alt="Kuo's Blog"></a>
-
-        <ul class="navbar-nav">
-          
-          
-          <li class="nav-item">
-            <a class="nav-link" href="/about">About</a>
-          </li>
-          
-          
-          
-          <li class="nav-item">
-            <a class="nav-link" href="/blog">Post</a>
-          </li>
-          
-          
-          
-          <li class="nav-item">
-            <a class="nav-link" href="/contact">Contact</a>
-          </li>
-          
-          
-        </ul>
-
-        
-        <!-- search -->
-        <div class="search pl-lg-4">
-          <button id="searchOpen" class="search-btn"><i class="ti-search"></i></button>
-          <div class="search-wrapper">
-            <form action="/search" class="h-100">
-              <input class="search-box px-4" id="search-query" name="s" type="search" placeholder="Type & Hit Enter...">
-            </form>
-            <button id="searchClose" class="search-close"><i class="ti-close text-dark"></i></button>
+    <!-- Focus Pillars -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">01 / Experience Pillars</span>
+            <h2 class="section-title">專業聚焦領域</h2>
           </div>
         </div>
-        
 
-        
-      </div>
-    </nav>
-  </div>
-</header>
-<!-- /navigation -->
+        <div class="timeline">
+          <article class="bento-card timeline-item">
+            <div class="timeline-tag">01 · ML &amp; RECSYS</div>
+            <div>
+              <h3 class="bento-title">機器學習模型與預測分析</h3>
+              <p class="bento-text">設計並部署推薦系統、需求預測與異常偵測模型，兼顧演算法準確度、推論延遲與商業指標可解釋性。</p>
+            </div>
+          </article>
 
-<section class="section-sm">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-8 mx-auto text-center">
-        
-        <img src="/images/author.jpg?v=2" alt="" class="img-fluid d-block mx-auto rounded-circle mb-4">
-        
-        <h4 class="widget-title">About Me</h4>
-        <div class="content">
-          <p>Hello! I'm Hao-Chieh Kuo, a passionate Data Scientist and Machine Learning Engineer with extensive experience in developing intelligent solutions that transform business operations. With a strong foundation in Python, machine learning algorithms, and statistical analysis, I specialize in building scalable data pipelines and predictive models that drive actionable insights.</p>
-          
-          <p>My professional journey spans across multiple industries, where I've successfully implemented machine learning solutions for recommendation systems, natural language processing, computer vision, and predictive analytics. I have a proven track record of leading data science projects from conception to deployment, working closely with cross-functional teams to ensure solutions meet business objectives.</p>
-          
-          <p>I'm passionate about staying at the forefront of emerging technologies in AI and machine learning, continuously learning and experimenting with new frameworks and methodologies. When I'm not building models or analyzing data, I enjoy sharing knowledge through technical writing, mentoring, and contributing to the data science community. I believe in the power of collaboration and am always excited to work on challenging projects that make a real impact.</p>
+          <article class="bento-card timeline-item">
+            <div class="timeline-tag">02 · CV &amp; NLP</div>
+            <div>
+              <h3 class="bento-title">電腦視覺與自然語言處理</h3>
+              <p class="bento-text">從攝影機影像品質校準、深度學習視覺推論到文本萃取與語意檢索，將非結構化資訊轉化為可用的系統能力。</p>
+            </div>
+          </article>
 
+          <article class="bento-card timeline-item">
+            <div class="timeline-tag">03 · AI WORKFLOW</div>
+            <div>
+              <h3 class="bento-title">AI Agents、MCP 與開發自動化</h3>
+              <p class="bento-text">運用 Model Context Protocol（MCP）、Open WebUI 與自動化腳本，將大型語言模型深度串接至日常資料處理與知識管理系統。</p>
+            </div>
+          </article>
+
+          <article class="bento-card timeline-item">
+            <div class="timeline-tag">04 · BUILDER</div>
+            <div>
+              <h3 class="bento-title">跨平台工具與開源實作</h3>
+              <p class="bento-text">善用 SwiftUI、TypeScript、Chrome Extension 與系統指令工具，快速驗證想法並開源分享給有相同需求的使用者。</p>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
+    <!-- Skill Matrix Bento -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">02 / Technical Stack</span>
+            <h2 class="section-title">技術堆疊一覽</h2>
+          </div>
+        </div>
 
+        <div class="bento-grid">
+          <article class="bento-card col-6">
+            <h3 class="bento-title">Data Science &amp; Machine Learning</h3>
+            <p class="bento-text">統計推論、特徵工程、模型評估與深度學習實作。</p>
+            <div class="pill-list">
+              <span class="pill pill-accent">Python</span>
+              <span class="pill">PyTorch</span>
+              <span class="pill">Scikit-learn</span>
+              <span class="pill">Pandas / NumPy</span>
+              <span class="pill">RecSys</span>
+              <span class="pill">NLP</span>
+              <span class="pill">Computer Vision</span>
+            </div>
+          </article>
 
-<section>
-  <div class="container-fluid px-0">
-    <div class="text-center">
-      <h4 class="widget-title">My Gallery</h4>
-    </div>
-    <div class="row no-gutters">
-      
-      <div class="col-lg-2 col-md-3 col-sm-4 col-6">
-        <a href="/images/gallery/1.jpg?v=2" class="venobox" data-gall="gallery"><img class="img-fluid w-100"
-            src="/images/gallery/1.jpg?v=2" alt=""></a>
+          <article class="bento-card col-6">
+            <h3 class="bento-title">Data Pipelines &amp; Engineering</h3>
+            <p class="bento-text">自動化擷取、清理、打包部署與穩定維運。</p>
+            <div class="pill-list">
+              <span class="pill pill-accent">SQL</span>
+              <span class="pill">ETL Pipelines</span>
+              <span class="pill">PyInstaller / CLI</span>
+              <span class="pill">Gmail / Google APIs</span>
+              <span class="pill">Git / GitHub</span>
+              <span class="pill">Shell / ADB</span>
+            </div>
+          </article>
+
+          <article class="bento-card col-6">
+            <h3 class="bento-title">AI Agents &amp; LLM Tooling</h3>
+            <p class="bento-text">打造可控、可擴展的本地與雲端 AI 協作流程。</p>
+            <div class="pill-list">
+              <span class="pill pill-accent">MCP (Model Context Protocol)</span>
+              <span class="pill">Open WebUI</span>
+              <span class="pill">AnkiConnect MCP</span>
+              <span class="pill">Agent Skills</span>
+              <span class="pill">Prompt Systems</span>
+            </div>
+          </article>
+
+          <article class="bento-card col-6">
+            <h3 class="bento-title">Apps, Web &amp; Extensions</h3>
+            <p class="bento-text">跨裝置原型開發與日常生產力工具。</p>
+            <div class="pill-list">
+              <span class="pill pill-accent">SwiftUI (macOS / iOS)</span>
+              <span class="pill">TypeScript</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">Chrome Extensions</span>
+              <span class="pill">Google Apps Script</span>
+              <span class="pill">HTML / Modern CSS</span>
+            </div>
+          </article>
+        </div>
       </div>
-      
-      <div class="col-lg-2 col-md-3 col-sm-4 col-6">
-        <a href="/images/gallery/2.jpg?v=2" class="venobox" data-gall="gallery"><img class="img-fluid w-100"
-            src="/images/gallery/2.jpg?v=2" alt=""></a>
-      </div>
-      
-      <div class="col-lg-2 col-md-3 col-sm-4 col-6">
-        <a href="/images/gallery/3.jpg?v=2" class="venobox" data-gall="gallery"><img class="img-fluid w-100"
-            src="/images/gallery/3.jpg?v=2" alt=""></a>
-      </div>
-      
-      <div class="col-lg-2 col-md-3 col-sm-4 col-6">
-        <a href="/images/gallery/4.jpg?v=2" class="venobox" data-gall="gallery"><img class="img-fluid w-100"
-            src="/images/gallery/4.jpg?v=2" alt=""></a>
-      </div>
-      
-      <div class="col-lg-2 col-md-3 col-sm-4 col-6">
-        <a href="/images/gallery/5.jpg?v=2" class="venobox" data-gall="gallery"><img class="img-fluid w-100"
-            src="/images/gallery/5.jpg?v=2" alt=""></a>
-      </div>
-      
-      <div class="col-lg-2 col-md-3 col-sm-4 col-6">
-        <a href="/images/gallery/6.jpg?v=2" class="venobox" data-gall="gallery"><img class="img-fluid w-100"
-            src="/images/gallery/6.jpg?v=2" alt=""></a>
-      </div>
-      
-      <div class="col-lg-2 col-md-3 col-sm-4 col-6">
-        <a href="/images/gallery/7.jpg?v=2" class="venobox" data-gall="gallery"><img class="img-fluid w-100"
-            src="/images/gallery/7.jpg?v=2" alt=""></a>
-      </div>
-      
-      <div class="col-lg-2 col-md-3 col-sm-4 col-6">
-        <a href="/images/gallery/8.jpg?v=2" class="venobox" data-gall="gallery"><img class="img-fluid w-100"
-            src="/images/gallery/8.jpg?v=2" alt=""></a>
-      </div>
-      
-      <div class="col-lg-2 col-md-3 col-sm-4 col-6">
-        <a href="/images/gallery/9.jpg?v=2" class="venobox" data-gall="gallery"><img class="img-fluid w-100"
-            src="/images/gallery/9.jpg?v=2" alt=""></a>
-      </div>
-      
-      <div class="col-lg-2 col-md-3 col-sm-4 col-6">
-        <a href="/images/gallery/10.jpg?v=2" class="venobox" data-gall="gallery"><img class="img-fluid w-100"
-            src="/images/gallery/10.jpg?v=2" alt=""></a>
-      </div>
-      
-      <div class="col-lg-2 col-md-3 col-sm-4 col-6">
-        <a href="/images/gallery/11.jpg?v=2" class="venobox" data-gall="gallery"><img class="img-fluid w-100"
-            src="/images/gallery/11.jpg?v=2" alt=""></a>
-      </div>
-      
-      <div class="col-lg-2 col-md-3 col-sm-4 col-6">
-        <a href="/images/gallery/12.jpg?v=2" class="venobox" data-gall="gallery"><img class="img-fluid w-100"
-            src="/images/gallery/12.jpg?v=2" alt=""></a>
-      </div>
-      
-    </div>
-  </div>
-</section>
+    </section>
+  </main>
 
+  <footer class="end container">
+    <span>Hao-Chieh Kuo · Taichung, Taiwan</span>
+    <nav aria-label="更多資訊">
+      <a href="/about/">關於我</a>
+      <a href="/blog/">技術文章</a>
+      <a href="/contact/">聯絡我</a>
+    </nav>
+  </footer>
 
-
-
-
-<footer>
-  <div class="container">
-    <div class="row align-items-start justify-content-between">
-      <div class="col-12 text-center mb-5">
-        <a href="/"><img src="/images/logo.png" alt="Kuo's Blog"></a>
-      </div>
-               
-      <div class="col-lg-2 col-md-4 col-sm-6 mb-5">
-        <h6 class="mb-4">Contact Me</h6>
-        <ul class="list-unstyled">
-          
-          <li class="mb-3"><a class="text-dark" href="mailto:v7368858@gmail.com"><i
-                class="ti-email mr-3 text-primary"></i>v7368858@gmail.com</a>
-          
-          </li>
-          
-                     
-          <li class="mb-3"><i class="ti-location-pin mr-3 text-primary"></i>台中, 台灣</li>
-          
-                     
-          <li class="mb-3"><a class="text-dark" href="https://github.com/kuonumber"><i
-                class="ti-github mr-3 text-primary"></i>github.com/kuonumber</a>
-          
-          </li>
-        </ul>
-      </div>
-      
-      <div class="col-lg-2 col-md-4 col-sm-6 mb-5">
-        <h6 class="mb-4">Social Contacts</h6>
-        <ul class="list-unstyled">
-          
-          <li class="mb-3"><a class="text-dark" href="https://github.com/kuonumber">GitHub</a></li>
-          
-          <li class="mb-3"><a class="text-dark" href="https://www.linkedin.com/in/kuohaochieh/">LinkedIn</a></li>
-          <li class="mb-3"><a class="text-dark" href="https://medium.com/@kuonumber">Medium</a></li>
-          
-        </ul>
-      </div>
-      <div class="col-lg-2 col-md-4 col-sm-6 mb-5">
-        <h6 class="mb-4">Categories</h6>
-        <ul class="list-unstyled">
-          <li class="mb-3"><a class="text-dark"
-              href="/categories/data-science">Data Science</a>
-          </li>
-          <li class="mb-3"><a class="text-dark"
-              href="/categories/machine-learning">Machine Learning</a>
-          </li>
-          <li class="mb-3"><a class="text-dark"
-              href="/categories/python">Python</a>
-          </li>
-          <li class="mb-3"><a class="text-dark"
-              href="/categories/technology">Technology</a>
-          </li>
-        </ul>
-      </div>
-            <div class="col-lg-2 col-md-4 col-sm-6 mb-5">
-        <h6 class="mb-4">Tags</h6>
-        <ul class="list-unstyled">
-          <li class="mb-3"><a class="text-dark"
-              href="/tags/python">Python</a>
-          </li>
-          <li class="mb-3"><a class="text-dark"
-              href="/tags/machine-learning">Machine Learning</a>
-          </li>
-          <li class="mb-3"><a class="text-dark"
-              href="/tags/data-science">Data Science</a>
-          </li>
-          <li class="mb-3"><a class="text-dark"
-              href="/tags/technology">Technology</a>
-          </li>
-        </ul>
-      </div>
-      
-      <div class="col-lg-2 col-md-4 col-sm-6 mb-5">
-        <h6 class="mb-4">Quick Links</h6>
-        <ul class="list-unstyled">
-          
-          <li class="mb-3"><a class="text-dark" href="/about">About</a></li>
-          
-          <li class="mb-3"><a class="text-dark" href="/blog">Blog</a></li>
-          
-          <li class="mb-3"><a class="text-dark" href="/contact">Contact</a></li>
-          
-        </ul>
-      </div>
-      <div class="col-12 border-top py-4 text-center">
-        | copyright © 2025 <a href="/">Hao-Chieh Kuo</a> - Data Scientist Portfolio | All Rights Reserved |
-      </div>
-    </div>
-  </div>
-</footer>
-
-<script>
-  var indexURL = "/index.json"
-</script>
-
-<!-- JS Plugins -->
-
-<script src="/plugins/jQuery/jquery.min.js"></script>
-
-<script src="/plugins/bootstrap/bootstrap.min.js"></script>
-
-<script src="/plugins/slick/slick.min.js"></script>
-
-<script src="/plugins/venobox/venobox.min.js"></script>
-
-<script src="/plugins/search/fuse.min.js"></script>
-
-<script src="/plugins/search/mark.js"></script>
-
-<script src="/plugins/search/search.js"></script>
-
-<!-- Main Script -->
-
-<script src="/js/script.min.js"></script>
-
-
-
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/js-cookie/2.2.1/js.cookie.min.js"></script>
-<div id="js-cookie-box" class="cookie-box cookie-box-hide">
-	This site uses cookies. By continuing to use this website, you agree to their use. <span id="js-cookie-button" class="btn btn-sm btn-primary ml-2">I Accept</span>
-</div>
-<script>
-	(function ($) {
-		const cookieBox = document.getElementById('js-cookie-box');
-		const cookieButton = document.getElementById('js-cookie-button');
-		if (!Cookies.get('cookie-box')) {
-			cookieBox.classList.remove('cookie-box-hide');
-			cookieButton.onclick = function () {
-				Cookies.set('cookie-box', true, {
-					expires:  2 
-				});
-				cookieBox.classList.add('cookie-box-hide');
-			};
-		}
-	})(jQuery);
-</script>
-
-
-<style>
-.cookie-box {
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  text-align: center;
-  z-index: 9999;
-  padding: 1rem 2rem;
-  background: rgb(71, 71, 71);
-  transition: all .75s cubic-bezier(.19, 1, .22, 1);
-  color: #fdfdfd;
-}
-
-.cookie-box-hide {
-  display: none;
-}
-</style>
+  <script src="/assets/js/data.js"></script>
+  <script src="/assets/js/main.js"></script>
 </body>
 </html>
