@@ -34,10 +34,10 @@
     {
       name: "anki-mcp-server",
       title: "Anki MCP Server",
-      stack: ["TypeScript", "MCP", "AnkiConnect"],
-      problem: "如何讓 AI 助理直接建立、搜尋與整理 Anki 記憶卡？",
-      approach: "用 TypeScript 實作符合 Model Context Protocol（MCP）的服務，透過 AnkiConnect 與本機 Anki 溝通，讓助理能呼叫卡片管理工具。",
-      flow: [["stars", "AI Agent"], ["layers", "MCP Server"], ["bookmark", "AnkiConnect"]]
+      stack: ["TypeScript", "MCP", "Codex CLI"],
+      problem: "如何把 Udemy 字幕整理成記憶卡，同時保留使用者的審核權？",
+      approach: "我在 Anki MCP Server 的開源分支上新增 Udemy Inbox。Codex 在唯讀環境產生草稿，服務驗證格式，使用者審核後才匯入 Anki。",
+      flow: [["layers", "Udemy Inbox"], ["stars", "Codex 草稿"], ["bookmark", "人工審核"]]
     },
     {
       name: "gmail_parser",

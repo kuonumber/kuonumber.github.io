@@ -18,10 +18,10 @@ window.KUO_DATA = {
   projects: [
     {
       name: "cleanyourtv",
-      title: "CleanYourTV",
+      title: "CleanYourTV 實作筆記",
       lang: "Shell / ADB",
       langColor: "#38bdf8",
-      summary: "透過 Wi-Fi ADB 為 Android TV / Google TV 去廣告並替換簡潔桌面，讓舊款智慧電視恢復 Apple TV 般的流暢體驗。",
+      summary: "記錄如何使用開源工具 CleanYourTV，透過 Wi-Fi ADB 為舊款 Android TV 移除廣告並更換桌面。",
       tags: ["Android TV", "ADB", "Open Source"],
       repo: "https://github.com/kuonumber/cleanyourtv",
       article: "https://kuonumber.medium.com/%E8%AE%93-2016-%E5%B9%B4%E7%9A%84-sony-%E9%9B%BB%E8%A6%96%E9%87%8D%E7%8D%B2%E6%96%B0%E7%94%9F-%E7%94%A8-cleanyourtv-%E5%B9%AB-android-tv-7-0-%E5%8E%BB%E5%BB%A3%E5%91%8A-%E6%8F%9B%E6%A1%8C%E9%9D%A2-7c02fbd2bf56"
@@ -41,7 +41,7 @@ window.KUO_DATA = {
       title: "Anki MCP Server",
       lang: "TypeScript",
       langColor: "#818cf8",
-      summary: "基於 Model Context Protocol（MCP）與 AnkiConnect 打造的伺服器，讓 AI Agent 直接協助建立、查詢與整理記憶卡片。",
+      summary: "擴充 Anki MCP Server，加入 Udemy Inbox、Codex 唯讀製卡與草稿驗證。",
       tags: ["MCP", "AI Agents", "TypeScript"],
       repo: "https://github.com/kuonumber/anki-mcp-server"
     },
