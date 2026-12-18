@@ -7,7 +7,7 @@ window.KUO_DATA = {
   profile: {
     name: "Hao-Chieh Kuo",
     handle: "kuonumber",
-    role: "Data Scientist & ML Engineer",
+    role: "AI Agent R&D · ML Engineer",
     location: "台中, 台灣",
     email: "v7368858@gmail.com",
     github: "https://github.com/kuonumber",
