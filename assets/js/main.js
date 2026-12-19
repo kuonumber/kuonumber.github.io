@@ -142,10 +142,15 @@
   }
 
   /* Render Article Card Markup */
+  function articleCover(a) {
+    return a.cover ? `<img class="article-cover" src="${escapeHtml(a.cover)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
+  }
+
   function articleCardHtml(a) {
     return `
       <a class="bento-card article-card" href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">
         <div>
+          ${articleCover(a)}
           <div class="article-meta">
             <span class="article-cat">${escapeHtml(a.category)}</span>
             <span class="article-date">${escapeHtml(a.displayDate)} · ${escapeHtml(a.lang)}</span>
@@ -212,14 +217,14 @@
               </div>
             </div>
           </div>
-          <div class="featured-visual" aria-hidden="true">
+          ${latest.cover ? articleCover(latest) : `<div class="featured-visual" aria-hidden="true">
             <div class="code-line"><span class="code-ln">01</span><span><span class="code-key">article</span> = {</span></div>
             <div class="code-line"><span class="code-ln">02</span><span>&nbsp;&nbsp;<span class="code-key">published</span>: <span class="code-str">"${escapeHtml(latest.date)}"</span>,</span></div>
             <div class="code-line"><span class="code-ln">03</span><span>&nbsp;&nbsp;<span class="code-key">topic</span>: <span class="code-str">"${escapeHtml(latest.category)}"</span>,</span></div>
             <div class="code-line"><span class="code-ln">04</span><span>&nbsp;&nbsp;<span class="code-key">source</span>: <span class="code-val">medium.com/@kuonumber</span>,</span></div>
             <div class="code-line"><span class="code-ln">05</span><span>&nbsp;&nbsp;<span class="code-key">total_posts</span>: <span class="code-val">${articles.length}</span></span></div>
             <div class="code-line"><span class="code-ln">06</span><span>}</span></div>
-          </div>
+          </div>`}
         </a>`;
     }
 

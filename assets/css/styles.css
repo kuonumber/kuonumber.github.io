@@ -891,3 +891,12 @@ a.bento-card:hover, .project-card:hover {
   #projects { padding-block: 1.5rem; }
 
 }
+
+.article-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.article-card .article-cover { margin-bottom: 1rem; }

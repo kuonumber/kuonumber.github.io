@@ -228,3 +228,19 @@ window.KUO_DATA = {
     }
   ]
 };
+
+// Medium slugs can change. Keep editorial metadata keyed by the stable post ID.
+if (window.MEDIUM_ARTICLES) {
+  const articles = window.KUO_DATA.articles;
+  const curated = new Map(articles.map(a => [a.url.split("-").pop(), a]));
+  for (const post of window.MEDIUM_ARTICLES) {
+    const existing = curated.get(post.id);
+    if (existing) {
+      const { title, date, displayDate, url, cover } = post;
+      Object.assign(existing, { title, date, displayDate, url, cover });
+    } else {
+      articles.push(post);
+    }
+  }
+  articles.sort((a, b) => b.date.localeCompare(a.date));
+}
